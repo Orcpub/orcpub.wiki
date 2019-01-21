@@ -101,37 +101,5 @@ At this point you will see a lot of text scrolling by, if successful it will end
 [main] INFO org.eclipse.jetty.server.Server - Started @12505ms
 ````
 
-Hit your ip address in your browser https://<yourip> or http://<yourip> and you should get the orcpub page.
+Hit your ip address in your browser https://yourip or http://yourip and you should get the orcpub page.
 
-## Docker commands (cheat sheet):
-
-Stop the docker containers after starting with docker-compose up
-
-`CNTRL+C`
-
-Run orcpub in the background:
-
-`docker-compose up -d`
-
-To Stop all running containers
-
-`docker stop $(docker ps -aq)`
-
-To Remove all containers
-
-`docker rm $(docker ps -aq)`
-
-To Remove all images
-
-`docker rmi $(docker images -q)`
-
-To cleanup (deletes everything in the docker storage)
-
-`docker system prune -af`
-
-If you want to pull the source from github (again and rebuild):
-
-````
-git pull origin develop
-docker-compose up --build
-````
