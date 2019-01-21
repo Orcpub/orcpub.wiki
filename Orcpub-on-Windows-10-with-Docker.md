@@ -108,16 +108,20 @@ At this point you will see a lot of text scrolling by, if successful it will end
 
 Hit your ip address in your browser https://localhost or http://localhost and you should get the orcpub page.
 
-#Errors and what to do about them
+# Errors and what to do about them
 
 ````
-ERROR: for orcpub_web_1  Cannot start service web: driver failed programming external connectivity on endpoint orcpub_web_1 (10a745f2ec8f3a6bfc370f19c04dd56b1ce67ed66ac6a1b3388caa37d7c97db1): Error starting userland proxy: Bind for 0.0.0.0:80: unexpected error Permission denied
+ERROR: for orcpub_web_1  Cannot start service web: driver failed programming external connectivity on endpoint
+orcpub_web_1 (10a745f2ec8f3a6bfc370f19c04dd56b1ce67ed66ac6a1b3388caa37d7c97db1): 
+Error starting userland proxy: Bind for 0.0.0.0:80: unexpected error Permission denied
 ````
 
 or
 
 ````
-ERROR: for orcpub_web_1  Cannot start service web: driver failed programming external connectivity on endpoint orcpub_web_1 (10a745f2ec8f3a6bfc370f19c04dd56b1ce67ed66ac6a1b3388caa37d7c97db1): Error starting userland proxy: Bind for 0.0.0.0:443: unexpected error Permission denied
+ERROR: for orcpub_web_1  Cannot start service web: driver failed programming external connectivity on endpoint
+orcpub_web_1 (10a745f2ec8f3a6bfc370f19c04dd56b1ce67ed66ac6a1b3388caa37d7c97db1): 
+Error starting userland proxy: Bind for 0.0.0.0:443: unexpected error Permission denied
 ````
 
 Something is using port 80 or 443.  Disable World Wide Web Publishing Service or find the process with
