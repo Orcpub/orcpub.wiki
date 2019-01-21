@@ -124,4 +124,4 @@ At this point you will see a lot of text scrolling by, if successful it will end
 [main] INFO org.eclipse.jetty.server.Server - Started @12505ms
 ````
 
-Hit your ip address in your browser https://<yourip> or http://<yourip> and you should get the orcpub page.
+Hit your ip address in your browser https://localhost or http://localhost and you should get the orcpub page.
