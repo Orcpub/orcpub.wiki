@@ -17,7 +17,7 @@ Next add c:\cygwin\bin\ to your path.
 
 Check to see if you have OpenSSL installed (Part of Cygwin)
 
-In the same cmd prompt type:
+Open a cmd prompt (start -> cmd) type:
 ````
 openssl
 ````
