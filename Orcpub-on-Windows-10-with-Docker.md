@@ -108,7 +108,7 @@ At this point you will see a lot of text scrolling by, if successful it will end
 
 Hit your ip address in your browser https://localhost or http://localhost and you should get the orcpub page.
 
-# Errors and what to do about them
+## Errors and what to do about them
 
 ````
 ERROR: for orcpub_web_1  Cannot start service web: driver failed programming external connectivity on endpoint
