@@ -11,7 +11,11 @@ Install Cygwin https://www.cygwin.com/setup-x86_64.exe
 
 Install to c:\cygwin\ and save the repository to c:\cygwin\
 
-Next add c:\cygwin\bin\ to your path.
+Next add c:\cygwin\bin\ to your System Variables Path.
+````
+# Select Path under System Variables
+C:\Users\john>rundll32 sysdm.cpl,EditEnvironmentVariables 
+````
 
 ## Pre install checks
 
