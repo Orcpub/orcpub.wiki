@@ -15,3 +15,11 @@ CSS is compiled/minified at build time, from a core file.
 >**The CSS core file is found here:**
 >
 > [https://github.com/Orcpub/orcpub/blob/develop/src/clj/orcpub/styles/core.clj](https://github.com/Orcpub/orcpub/blob/develop/src/clj/orcpub/styles/core.clj)
+
+### Magic Item Editing/Changes
+The save event for custom items:
+[https://github.com/Orcpub/orcpub/blob/develop/src/cljs/orcpub/dnd/e5/views.cljs#L7245](https://github.com/Orcpub/orcpub/blob/develop/src/cljs/orcpub/dnd/e5/views.cljs#L7245)
+
+Magic Item Builder:
+[https://github.com/Orcpub/orcpub/blob/develop/src/cljc/orcpub/dnd/e5/magic_items.cljc](https://github.com/Orcpub/orcpub/blob/develop/src/cljc/orcpub/dnd/e5/magic_items.cljc)
+
