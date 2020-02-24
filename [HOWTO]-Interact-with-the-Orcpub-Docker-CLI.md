@@ -13,4 +13,10 @@ ports:
    - "4335:4335"
    - "4336:4336"
 ```
-#### Run `lein repl` from host
+#### Utilizing local orcpub to interact with dockered datomic
+1. `cd` to local/host orcpub directory
+2. Run `lein repl` from host
+> Note: If on Ubuntu you will want to specify Leiningen 2.8.3 or lower
+3. When prompted run `(start-server)
+4. Run (verify-new-user "<your account's email>")
+> Note: The "parentheses" are required
