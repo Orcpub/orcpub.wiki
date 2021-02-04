@@ -2,4 +2,4 @@
 
 # Getting Started
 
-Lorem Ipsum... 
+https://github.com/Orcpub/orcpub/wiki/Getting-familiar-with-Clojure-Clojurescript
