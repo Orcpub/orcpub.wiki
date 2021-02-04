@@ -1,9 +1,9 @@
 > This is a work in progress and I'll be adding things as we learn them or realize they'll be sore points for new CLJ/S volunteers
 
-#Getting familiar with the eccentricities of CLJ/S
+# Getting familiar with the eccentricities of CLJ/S
 
 ## "Shorthand" in macros
-> [Source: clojure-doc](http://clojure-doc.org/articles/language/macros.html)
+> [source: clojure-doc](http://clojure-doc.org/articles/language/macros.html)
 
 You'll notice in a lot of the files the use of macros defined as `defmacro`.
 Macros in clojure and clojurescript use shorthand characters for a lot of inline manipulation. These are those characters.
