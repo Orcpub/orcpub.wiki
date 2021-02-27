@@ -35,9 +35,12 @@ Output
                └─10113 docker-containerd --config /var/run/docker/containerd/containerd.toml
 ````
 Next, install Docker Compose
+You can check the latest release version here:
+
+https://github.com/docker/compose/releases
 
 ````
-sudo curl -L https://github.com/docker/compose/releases/download/1.21.2/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose`
+sudo curl -L https://github.com/docker/compose/releases/download/1.28.5/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose`
 ````
 
 Next we'll set the permissions:
@@ -52,7 +55,7 @@ This will print out the version we installed:
 
 Output
 
-`docker-compose version 1.21.2, build a133471`
+`docker-compose version 1.28.5, build xxxx`
 
 ## Install OrcPub
 
@@ -60,7 +63,7 @@ Output
 
 `git clone https://github.com/Orcpub/orcpub.git`
 
-This will copy the orcpub from Github down to your home/orcpub dir
+This will copy the orcpub repo from Github down to your home/orcpub dir
 Now edit docker-compose.yaml and change settings:
 
 `nano docker-compose.yaml`
