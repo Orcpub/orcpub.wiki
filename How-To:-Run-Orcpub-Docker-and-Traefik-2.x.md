@@ -1,6 +1,10 @@
 ## Using Orcpub with Docker and Traefik 2.x with LetsEncrypt
 This assumes you have a working docker environment.
-The following are docker compose files that use Traefik 2.x's LetsEncrypt acme dns challenge against Cloudflare.  See the documentation if you want to use other providers
+
+* Traefik 2.x
+* LetsEncrypt acme dns challenge against Cloudflare.  
+
+See the documentation if you want to use other providers
 
 https://doc.traefik.io/traefik/https/acme/#providers
 
@@ -202,7 +206,6 @@ services:
       resources:
         limits:
           # Set memory limits to 2x+1gb so backups can run.
-          # to run backups
           memory: 9G
         reservations:
           memory: 9G
