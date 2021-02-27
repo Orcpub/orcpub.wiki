@@ -1,10 +1,10 @@
-## Using Orcpub with Docker and Traefik 2.x with LetsEncrypt
-This assumes you have a working docker environment.
+## Using Orcpub with Docker and Traefik 2.x with LetsEncrypt against CloudFlare's DNS challenge.
+This assumes you have a working docker environment with:
 
+* Domain is on CloudFlare
 * Traefik 2.x
-* LetsEncrypt acme dns challenge against Cloudflare.  
 
-See the documentation if you want to use other providers
+See the documentation if you want to use other acme providers for issuing certificates automatically. 
 
 https://doc.traefik.io/traefik/https/acme/#providers
 
@@ -14,6 +14,9 @@ First you will have to create a couple network for the containers.
 docker network create -d overlay --attachable postfix
 docker network create -d overlay --attachable orcpub-network
 ```
+Create your CloudFlare API key if you don't have one already
+
+https://support.cloudflare.com/hc/en-us/articles/200167836-Managing-API-Tokens-and-Keys
 
 ## Traefik 2.x compose file
 Edit the file to match your environment
