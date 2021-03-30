@@ -3,6 +3,7 @@ This assumes you have a working docker environment with:
 
 * Domain is on CloudFlare
 * Traefik 2.x
+* Docker
 
 See the documentation if you want to use other acme providers for issuing certificates automatically. 
 
