@@ -2,5 +2,5 @@ The OrcPub2 project is a complicated mesh of several QoL clojure(script) librari
 
 ## Reagent Links
 
-1. (Purely Functional's tutorial to Reagent and Re-Frame)[https://purelyfunctional.tv/guide/reagent/]
-  * (Using `nil`, true, and false) [https://purelyfunctional.tv/guide/reagent/#nil-attr]
+1. [Purely Functional's tutorial to Reagent and Re-Frame](https://purelyfunctional.tv/guide/reagent/)
+   * [Using `nil`, true, and false](https://purelyfunctional.tv/guide/reagent/#nil-attr)
