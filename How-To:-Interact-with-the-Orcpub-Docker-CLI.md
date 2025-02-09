@@ -17,6 +17,6 @@ ports:
 1. `cd` to local/host orcpub directory
 2. Run `lein repl` from host
 > Note: If on Ubuntu you will want to specify Leiningen 2.8.3 or lower
-3. When prompted run `(start-server)
-4. Run (verify-new-user "<your account's email>")
+3. When prompted run `(start-server)`
+4. Run `(verify-new-user "<your account's email>")`
 > Note: The "parentheses" are required
